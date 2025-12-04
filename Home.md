@@ -1,2 +1,3 @@
 - [New Thales ID Cards in Estonia (2025)](New-Thales-ID-Cards-in-Estonia-2025)
 - [Usage with older .NET versions](usage-with-older-dotnet-versions)
+- [How to implement digital signing in a .NET web application back end](How-to-implement-digital-signing-in-a-.NET-web-application-back-end)
